@@ -1,4 +1,4 @@
-# PrepScale — Cocktail Builder v3
+# PrepScale — Cocktail Builder v7
 
 Offline-first recipe scaling app for the Hunan-style cocktail program.
 
@@ -9,8 +9,7 @@ Offline-first recipe scaling app for the Hunan-style cocktail program.
 4. Enter the amount. Results update automatically as you type.
 
 ### Calculator behavior
-- The ingredient selector in **I HAVE** displays ingredient names only; the default recipe quantity is prefilled in the quantity field.
-- Garden State Adjacent defaults to Tomatoes and limits the **I HAVE** reference choices to Tomatoes, English cucumber and Fennel bulb. The produce mix updates live as the quantity changes.
+- The **I HAVE** reference ingredients appear as selectable tag buttons for every recipe; selecting a tag pre-fills its original recipe quantity. Garden State Adjacent defaults to Tomatoes and offers only Tomatoes, English cucumber and Fennel bulb. All recipe calculations update live as the quantity changes.
 - **I NEED** uses only the recipe's finished product as the scaling reference.
 - Recipes without a confirmed finished yield cannot be scaled in **I NEED** mode until the yield is added in the recipe library.
 - Mass and volume are not automatically interconverted.
@@ -22,3 +21,8 @@ Use Recipe library to add, edit or delete formulas. Export recipe backup regular
 
 ## Install / offline
 For full PWA installation and service-worker offline caching, serve over localhost or HTTPS. Opening the HTML file directly still allows local use, but service workers may not run under `file://`.
+
+### Baijiu By The Bayou — Shiitake ghee wash
+- Reference options: Michter’s Rye whiskey (default, 9,000 ml), Ghee (750 g), and dried shiitake mushrooms (90 g) only.
+- Method and temperatures/times are included in the recipe instructions.
+- Finished yield is variable and should be measured after fat separation.
