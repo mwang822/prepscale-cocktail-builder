@@ -1,4 +1,4 @@
-# PrepScale — Cocktail Builder v7
+# PrepScale — Cocktail Builder v6
 
 Offline-first recipe scaling app for the Hunan-style cocktail program.
 
@@ -21,8 +21,3 @@ Use Recipe library to add, edit or delete formulas. Export recipe backup regular
 
 ## Install / offline
 For full PWA installation and service-worker offline caching, serve over localhost or HTTPS. Opening the HTML file directly still allows local use, but service workers may not run under `file://`.
-
-### Baijiu By The Bayou — Shiitake ghee wash
-- Reference options: Michter’s Rye whiskey (default, 9,000 ml), Ghee (750 g), and dried shiitake mushrooms (90 g) only.
-- Method and temperatures/times are included in the recipe instructions.
-- Finished yield is variable and should be measured after fat separation.
