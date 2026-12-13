@@ -1,4 +1,4 @@
-# PrepScale — Cocktail Builder v6
+# PrepScale — Cocktail Builder v8
 
 Offline-first recipe scaling app for the Hunan-style cocktail program.
 
@@ -21,3 +21,14 @@ Use Recipe library to add, edit or delete formulas. Export recipe backup regular
 
 ## Install / offline
 For full PWA installation and service-worker offline caching, serve over localhost or HTTPS. Opening the HTML file directly still allows local use, but service workers may not run under `file://`.
+
+### Summer Echoes — Guava purée clarification
+- I HAVE reference: Guava purée only, default 360 oz.
+- Recipe basis: 360 oz guava purée + 175 oz water; 21 g pectinase, 51 g Kieselsol and 51 g chitosan.
+- Warm with pectinase at 95–105°F for 60–90 minutes; add Kieselsol, wait 20–30 minutes, then add chitosan; settle overnight, decant and finish through the Spinzall.
+- Finished yield is variable; measure the actual clarified yield before calculating cordial additions.
+
+### Baijiu By The Bayou — Shiitake ghee wash
+- Reference options: Michter’s Rye whiskey (default, 9,000 ml), Ghee (750 g), and dried shiitake mushrooms (90 g) only.
+- Method and temperatures/times are included in the recipe instructions.
+- Finished yield is variable and should be measured after fat separation.
